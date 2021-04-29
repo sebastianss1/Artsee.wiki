@@ -1,6 +1,4 @@
-Welcome to the ARTSEE wiki!
-
-#MVP List
+# MVP List
 ARTSEE is a clone of Artsy - an art platform that allows users to view, inquire, purchase and learn about art.
 
 ## 1. Hosting on Heroku (0.5 days)
