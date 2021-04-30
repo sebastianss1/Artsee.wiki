@@ -4,13 +4,12 @@ Artsee is a clone of Artsy - an art platform that allows users to search, explor
 ## 1. Hosting on Heroku (0.5 days)
 
 ## 2. Authentication (2 days)
-* Landing page will not essentially differ between logged in and logged out users
+* Users can make searches and view an "explore" page without logging in.
 * Users can sign up for new accounts, sign in to existing accounts, and log out from the current user
-* Users can use a demo login with full access to the site rather than creating a new account
+* Users can use a demo login rather than creating a new account
 * When signing up, users will be asked to provide their full name and additional information to populate their profile that can be edited at a later time
 * If an invalid input is provided at any point in the sign up or log in process, appropriate error messages will be displayed. These will be cleared on navigating away from the form's page.
 * Users cannot use certain features without logging in (inquiring, purchasing, favoriting, and following)
-* Users can make searches and view an "explore" page without logging in.
 
 ## 3. Artworks, Artists, Institutions (2 days)
 * Logged in and logged out users can view art made by a specific artist 
