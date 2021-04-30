@@ -1,4 +1,4 @@
-Welcome to the ARTSEE wiki!
+Welcome to the Artsee wiki!
 
 ## Design Docs
 
