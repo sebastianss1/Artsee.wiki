@@ -7,7 +7,7 @@ Artsee is a clone of Artsy - an art platform that allows users to search, explor
 * Users can make searches and view an "explore" page without logging in.
 * Users can sign up for new accounts, sign in to existing accounts, and log out from the current user
 * Users can use a demo login rather than creating a new account
-* When signing up, users will be asked to provide their full name and additional information to populate their profile as well as a question on how they plan to use Artsee, favorite artists, categories
+* When signing up, users will be asked to provide their full name and additional information to populate their profile as well as a question on how they plan to use Artsee, favorite artists, and their budget.
 * If an invalid input is provided at any point in the sign up or log in process, appropriate error messages will be displayed. These will be cleared on navigating away from the form's page.
 * Users cannot use certain features without logging in (inquiring, purchasing, favoriting, and following)
 
