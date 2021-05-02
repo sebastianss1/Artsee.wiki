@@ -3,3 +3,4 @@ Welcome to the Artsee wiki!
 ## Design Docs
 
 * [MVP List](https://github.com/sebastianss1/ARTSEE/wiki/MVP-List)
+* [Schema](https://github.com/sebastianss1/Artsee/wiki/Schema)
