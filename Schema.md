@@ -44,22 +44,17 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
-| title | string | not null, indexed |
-| artist name | string | not null, indexed |
-| artist id | integer | not null, indexed, foreign key |
-| dimensions | string | not null, indexed |
-| medium | string | not null, indexed |
-| availability | boolean | not null, indexed |
-| price | integer | not null, indexed |
-| condition | string |  |
-| signature | string |  |
+| name | string | not null, indexed |
+| birth year | integer | not null, indexed |
+| nationality | string | not null, indexed |
+| bio | text | |
+| gallery id | integer | not null, indexed, foreign key |
 | certificate of authenticity | string |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* index on `title, artist name, dimensions, medium, availability, price `
-* index on `{ title, artist id }`
-* `artist_id` references `artists`
+* index on `name, birth year, nationality, gallery id`
+* `gallery id` references `galleries`
 
 
 
