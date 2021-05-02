@@ -30,6 +30,7 @@
 | artist id | integer | not null, indexed, foreign key |
 | dimensions | string | not null, indexed |
 | medium | string | not null, indexed |
+| category | string | not null, indexed |
 | availability | boolean | not null, indexed |
 | price | integer | not null, indexed |
 | condition | string |  |
@@ -38,7 +39,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* index on `title, artist name, dimensions, medium, availability, price `
+* index on `title, artist name, dimensions, medium, availability, price, category `
 * index on `{ title, artist id }`
 * `artist_id` references `artists`
 
@@ -60,6 +61,54 @@
 
 * index on `name, birth year, nationality, gallery id`
 * `gallery id` references `galleries`
+
+
+## *`Galleries + Institutions`*
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | integer | not null, primary key |
+| name | string | not null, indexed |
+| location | string | not null, indexed |
+| website url | string |  |
+| about | text |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on `name, location`
+
+## *`Follows`*
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | integer | not null, primary key |
+| follower id | integer | not null, indexed, foreign key |
+| artist id | integer | not null, indexed, foreign key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on `[follower id, artist id], unique: true`
+* `follower id` references `users`
+* `artist id` references `artists`
+
+
+## *`Likes`*
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | integer | not null, primary key |
+| liker id | integer | not null, indexed, foreign key |
+| likeable id | integer | not null, indexed, foreign key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on `[likeable id, likeable type, liker id], unique: true`
+* index on `liker id`
+* `liker id` references `users`
+* likeable id references `artwork`
+
+
+
 
 
 
