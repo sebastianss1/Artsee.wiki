@@ -40,7 +40,7 @@
 | updated_at | datetime | not null |
 
 * index on `title, artist name, dimensions, medium, availability, price, category `
-* index on `{ title, artist id }`
+* index on `[ title, artist id ], unique: true`
 * `artist_id` references `artists`
 
 
