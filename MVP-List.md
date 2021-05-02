@@ -34,7 +34,7 @@ Artsee is a clone of Artsy - an art platform that allows users to search, explor
 * Logged in users can purchase artwork directly on an artwork page with a button that links to a credit card checkout page
 
 ## 7. Search (2 days)
-Users can search for artists, artworks and galleries by their names
+* Users can search for artists, artworks and galleries by their names
 * Users can search for artists, artworks and galleries containing the search string
 * The current string and results for other users display in search suggestions
 * Clicking an item in search suggestions takes you to that item's page
