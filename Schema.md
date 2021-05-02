@@ -1,5 +1,7 @@
 # Postgres Database Schema
 
+
+
 ## *`Users`*
 
 | column name | data type | details |
@@ -15,6 +17,7 @@
 * index on email, unique: true
 * index on name 
 * index on session_token, unique: true 
+
 
 
 ## *`Artworks`*
@@ -38,6 +41,8 @@
 * index on `title, artist name, dimensions, medium, availability, price `
 * index on `{ title, artist id }`
 * `artist_id` references `artists`
+
+
 
 ## *`Artists`*
 
