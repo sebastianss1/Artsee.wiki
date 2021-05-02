@@ -2,7 +2,7 @@
 
 
 
-## *`Users`*
+## *`users`*
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
@@ -20,7 +20,7 @@
 
 
 
-## *`Artworks`*
+## *`artworks`*
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
@@ -45,7 +45,7 @@
 
 
 
-## *`Artists`*
+## *`artists`*
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
@@ -63,7 +63,7 @@
 * `gallery id` references `galleries`
 
 
-## *`Galleries + Institutions`*
+## *`galleries + institutions`*
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
@@ -77,7 +77,7 @@
 
 * index on `name, location`
 
-## *`Follows`*
+## *`follows`*
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
@@ -92,7 +92,7 @@
 * `artist id` references `artists`
 
 
-## *`Likes`*
+## *`likes`*
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
