@@ -9,7 +9,8 @@
                 name: "Sebastian Sanchez",
                 reason_for_using: "buy art & design",
                 budget: "under 2,500"
-                joined: "May 2021" // Our backend will send just a month/day string parsed from the `created_at` column rather than a representation of the date object as we won't need
+                joined: "May 2021" 
+// Our backend will send just a month/day string parsed from the `created_at` column rather than a representation of the date object as we won't need
             },
             // The current user might see another user's song without navigating to their profile, in which case they would only see this data
             12: {
