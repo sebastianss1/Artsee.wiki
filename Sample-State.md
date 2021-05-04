@@ -1,4 +1,4 @@
 ```js
 hello 
-function forGetMeNot()
+function forGetThis
 ```
