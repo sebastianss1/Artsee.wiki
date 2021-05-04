@@ -2,25 +2,23 @@
 {
     entities: {
         users: {
-            // There might be different information for each user depending on how the current user has interacted with them
-            // 11 is the current user, so will be the only one that might have "email" in their state
-            11: {
-                id: 11,
-                    email: "orca@ocean.com",
-                        handle: "totallyawhale",
-                            name: "Whale McWhale",
-                                avatarImg: "somepath/orca.png",
-                                    bio: "Orcas are 'killer whales,' so I belong here and not at Clicker with the dolphins...right?",
-                                        joined: "April 2021" // Our backend will send just a month/day string parsed from the `created_at` column rather than a representation of the date object as we won't need
+            // 3 is the current user, so will be the only one that might have "email" in their state
+            3: {
+                id: 3,
+                email: "sebastian@gmail.com",
+                name: "Sebastian Sanchez",
+                reason_for_using: "buy art & design",
+                joined: "May 2021" // Our backend will send just a month/day string parsed from the `created_at` column rather than a representation of the date object as we won't need
             },
             // The current user might see another user's song without navigating to their profile, in which case they would only see this data
-            18: {
-                id: 18,
-                    handle: "awakeneddruid",
-                        name: "Walter Wael",
-                            avatarImg: "somepath/walterHeadshot.png"
+            12: {
+                id: 12,
+                email: "dan@gmail.com",
+                name: "Dan Sanchez",
+                reason_for_using: "research art prices",
+                joined: "June 2020"
             },
-            // After navigating to latebluemer's profile, they have more details in their state (but NOT email)
+
             24: {
                 id: 24,
                     handle: "latebluemer",
