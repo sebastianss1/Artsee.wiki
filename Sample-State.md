@@ -39,10 +39,10 @@
                 dimensions: "22 x 22in",
                 medium: "felt, foam,  Digital print on brushed suede",
                 category: "mixed media",
-                availability: "not for sale" // price does not show if not for sale
+                availability: "not for sale", // price does not show if not for sale
                 certificate_of_authenticity: true,
                 liked: true // boolean indicating if current user already likes this artwork 
-                createdAt: "2021-04-10T15:13:50.170Z"
+                createdAt: "2021-04-10T15:13:50.170Z",
                 //signed does not show up if the piece is not signed
             108: {
                 id: 108,
