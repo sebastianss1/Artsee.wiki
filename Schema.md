@@ -35,6 +35,7 @@
 | category | string | not null, indexed |
 | availability | boolean | not null, indexed |
 | price | integer | not null, indexed |
+| about | text |  |
 | condition | string |  |
 | signature | string |  |
 | certificate of authenticity | string |  |
