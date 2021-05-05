@@ -27,7 +27,7 @@
                 condition: "new",
                 signature: "signed on back",
                 certificate_of_authenticity: true,
-                liked: true // boolean indicating if current user already likes this artwork 
+                liked: true, // boolean indicating if current user already likes this artwork 
                 createdAt: "2021-04-10T15:13:50.170Z"
             },
             96: {
