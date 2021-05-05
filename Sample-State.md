@@ -2,8 +2,7 @@
 {
     entities: {
         users: {
-            // 3 is the current user, so will be the only one that might have "email" in their state
-            // there are no profile pages so each user can view their own
+            // 3 is the current user, so will be the only one that might have "email" in their state - there are no profile pages so each user can view their own
             3: {
                 id: 3,
                 email: "sebastian@gmail.com",
