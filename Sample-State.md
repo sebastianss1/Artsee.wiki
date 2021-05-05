@@ -89,8 +89,8 @@
                 gallery_name: "Jessica Silverman Gallery" // linked through gallery id
                 followed: true // checks if current user follows them
                 createdAt: "2021-04-10T15:13:50.170Z"
-            },
-        },
+                 },
+           },
         galleries: {
             54: {
                 id: 54,
@@ -114,8 +114,8 @@
                 website_url: "www.jessicasilvermangallery.com",
                 about: Jessica Silverman is a contemporary art gallery with an international reputation for curating compelling exhibitions, building artists’ careers, and collaborating with collectors who are keen on positive provenance.",
                 createdAt: "2021-04-10T15:13:50.170Z"
+                },
             },
-        },
         follows: {
             21: {
                 id: 21,
@@ -136,18 +136,18 @@
                 id: 39,
                 followerId: 18,
                 artist_id: 24
-            }
-        },
-    },
+                }
+            },
+          },
     ui: {
         loading: false,
             modal: "signup" // false if no modal is open
-    },
+         },
     session: {
         currentUserId: 3,
             currentArtitsFollowed: [108, 85]
             currentArtworkLikes: [77, 96]
-    },
+        },
     errors: {
         login: { 
            ["Oh no! it looks like something went wrong"],
