@@ -3,57 +3,61 @@
     entities: {
         users: {
             // 3 is the current user, so will be the only one that might have "email" in their state
+            // there are no profile pages so each user can **_only_** view their own
             3: {
                 id: 3,
                 email: "sebastian@gmail.com",
                 name: "Sebastian Sanchez",
                 reason_for_using: "buy art & design",
-                budget: "under 2,500"
-                joined: "May 2021" 
-// Our backend will send just a month/day string parsed from the `created_at` column rather than a representation of the date object as we won't need
+                budget: "under 2,500",
+                joined: "May 2021" // Our backend will send just a month/day string parsed from the `created_at` column rather than a representation of the date object as we won't need
             },
-            // The current user might see another user's song without navigating to their profile, in which case they would only see this data
-            12: {
-                id: 12,
-                email: "dan@gmail.com",
-                name: "Dan Sanchez",
-                reason_for_using: "research art prices",
-                joined: "June 2020"
+        artworks: {
+            77: {
+                id: 77,
+                title: "Untitled (Anxious Men)"
+                year: "2020"
+                artist_name: "Rashid Johnson"
+                artist_id: "132"
+                dimensions: "30 x 30in"
+                medium: "oil on canvas"
+                category: "painting"
+                availability: "for sale"
+                price: $1,000,000
+                condition: "new"
+                signature: "signed on back"
+                certificate_of_authenticity: true
+                liked: true // boolean indicating if current user already likes this artwork 
+                createdAt: "2021-04-10T15:13:50.170Z"
             },
-
-            24: {
-                id: 24,
-                    handle: "latebluemer",
-                        name: "latebluemer",
-                            avatarImg: "somepath/blue.png",
-                                bio: "Always spouting nonsense",
-                                    joined: "April 2021"
-            },
-        },
-        songs: {
-            31: {
-                id: 31,
-                    authorId: 18,
-                        body: "Fluke, I am your father",
-                            liked: true, // boolean indicating if current user is already liking this song can be sent with the song's information from the backend to save needing to iterate through the current user's `likedSongs` array
-                                likes: 12, // the count of likers for this song - does not care who they are
-                                    createdAt: "2021-04-10T15:13:50.170Z"
-            },
-            38: {
-                id: 38,
-                    authorId: 24,
-                        body: "My life is too overwhaleming",
-                            liked: true,
-                                likes: 5,
-                                    createdAt: "2021-04-14T10:03:01.130Z"
-            },
-            39: {
-                id: 39,
-                    authorId: 18,
-                        body: "Whale whale whale, what have we here?",
-                            liked: false,
-                                likes: 3,
-                                    createdAt: "2021-04-19T05:38:05.674Z"
+            96: {
+                id: 96,
+                title: “Portrait of Casey as a Young Man”
+                year: "2020"
+                artist_name: "Lucia Hierro"
+                artist_id: "85"
+                dimensions: "22 x 22in"
+                medium: "felt, foam,  Digital print on brushed suede"
+                category: "mixed media"
+                availability: "not for sale" // price does not show if not for sale
+                certificate_of_authenticity: true
+                liked: true // boolean indicating if current user already likes this artwork 
+                createdAt: "2021-04-10T15:13:50.170Z"
+                //signed does not show up if the piece is not signed
+            108: {
+                id: 108,
+                title: “Observation”
+                year: "2017"
+                artist_name: "Sadie Barnette"
+                artist_id: "325"
+                dimensions: "24 x 18in"
+                medium: "archival pigment print"
+                category: "print"
+                availability: "not for sale" // price does not show if not for sale
+                certificate_of_authenticity: true
+                signature: "certificate of authenticity"
+                liked: false
+                createdAt: "2021-04-10T15:13:50.170Z"
             },
             42: {
                 id: 42,
