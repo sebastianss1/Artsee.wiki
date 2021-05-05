@@ -53,11 +53,11 @@
                 dimensions: "24 x 18in",
                 medium: "archival pigment print",
                 category: "print",
-                about: "This work engages as primary source material the 500-page FBI surveillance file kept on her father, Rodney Barnette, who founded the Compton, California, chapter of the Black Panther Party in 1968. In the artist’s hands these repressive documents are reclaimed – splashed with pink spray paint and adorned with crystals – in an intergenerational assertion of the power of the personal as political. "
-                availability: "not for sale" // price does not show if not for sale
-                certificate_of_authenticity: true
-                signature: "certificate of authenticity"
-                liked: false
+                about: "This work engages as primary source material the 500-page FBI surveillance file kept on her father, Rodney Barnette, who founded the Compton, California, chapter of the Black Panther Party in 1968. In the artist’s hands these repressive documents are reclaimed – splashed with pink spray paint and adorned with crystals – in an intergenerational assertion of the power of the personal as political. ",
+                availability: "not for sale" // price does not show if not for sale,
+                certificate_of_authenticity: true,
+                signature: "certificate of authenticity",
+                liked: false,
                 createdAt: "2021-04-10T15:13:50.170Z"
             },
             42: {
