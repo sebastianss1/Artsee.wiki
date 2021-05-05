@@ -60,69 +60,82 @@
                 liked: false,
                 createdAt: "2021-04-10T15:13:50.170Z"
             },
-            42: {
-                id: 42,
-                    authorId: 11,
-                        body: "I do a killer whale impression!",
-                            liked: false,
-                                likes: 1,
-                                    createdAt: "2021-05-01T11:31:03.967Z"
+        artists: {
+            132: {
+                id: 132,
+                name: "Rashid Johnson",
+                year: "1977",
+                nationality: "American"
+                bio: "Rashid Johnson (born 1977) is an American artist who produces conceptual post-black art."
+                gallery_name: "Hauser & Wirth" // linked through gallery id
+                followed: true // checks if current user follows them
+                createdAt: "2021-04-10T15:13:50.170Z"
+            85: {
+                id: 85,
+                name: "Lucia Hierro",
+                year: "1987",
+                nationality: "Dominican",
+                bio: "Lucia Hierro (b. 1987) is a Dominican American conceptual artist born and raised in New York City, Washington Heights/Inwood, and currently based in the South Bronx.",
+                gallery_name: "Charlie James Gallery" // linked through gallery id
+                followed: true // checks if current user follows them
+                createdAt: "2021-04-10T15:13:50.170Z"
             },
-            45: {
-                id: 45,
-                    authorId: 18,
-                        body: "You know that feeling when you're just an awakened whale wild-shaped into a seahorse?",
-                            liked: false,
-                                likes: 0,
-                                    createdAt: "2021-05-03T01:33:45.896Z"
-            }
+            325: {
+                id: 325,
+                name: "Sadie Barnette",
+                year: "1987",
+                nationality: "American",
+                bio: "Sadie Barnette’s multimedia practice illuminates her own family history as it mirrors a collective history of repression and resistance in the United States.",
+                gallery_name: "Jessica Silverman Gallery" // linked through gallery id
+                followed: true // checks if current user follows them
+                createdAt: "2021-04-10T15:13:50.170Z"
+            },
         },
-        replies: {
-            2: {
-                id: 2,
-                    parentSongId: 38,
-                        body: "Nowhere to float but up!",
-                            authorId: 11,
-                                likes: 1,
-                                    createdAt: "2021-05-01T07:28:26.524Z"
+        galleries: {
+            54: {
+                id: 54,
+                name: "Hauser & Wirth",
+                location: "New York" "London" "Los Angeles",
+                website_url: "www.hauserwirth.com"
+                about: "Hauser & Wirth has built a reputation for its dedication to artists and support of visionary artistic projects worldwide."
+                createdAt: "2021-04-10T15:13:50.170Z"
+            160: {
+                id: 160,
+                name: "Charlie James Gallery",
+                location: "Los Angeles",
+                website_url: "www.cjamesgallery.com",
+                about: Charlie James Gallery is known for discovering emerging artists and bringing them to an international audience.",
+                createdAt: "2021-04-10T15:13:50.170Z"
             },
-            4: {
-                id: 4,
-                    parentSongId: 38,
-                        body: "You have to be your own biggest fin in life!",
-                            authorId: 18,
-                                likes: 1,
-                                    createdAt: "2021-05-03T08:04:05.033Z"
-            },
-            8: {
-                id: 2,
-                    parentSongId: 42,
-                        body: "You always dive into the role! :)",
-                            authorId: 24,
-                                likes: 0,
-                                    createdAt: "2021-05-04T02:29:07.255Z"
+            89: {
+                id: 89,
+                name: "Jessica Silverman Gallery",
+                location: "San Francisco",
+                website_url: "www.jessicasilvermangallery.com",
+                about: Jessica Silverman is a contemporary art gallery with an international reputation for curating compelling exhibitions, building artists’ careers, and collaborating with collectors who are keen on positive provenance.",
+                createdAt: "2021-04-10T15:13:50.170Z"
             },
         },
         follows: {
             21: {
                 id: 21,
-                    followerId: 11,
-                        followeeId: 24
+                followerId: 11,
+                artist_id: 24  // associated through artist page
             },
             26: {
                 id: 26,
-                    followerId: 18,
-                        followeeId: 11
+                followerId: 3,
+                artist_id: 325
             },
-            27: {
-                id: 27,
-                    followerId: 24,
-                        followeeId: 11
+            35: {
+                id: 25,
+                followerId: 24,
+                artist_id: 53
             },
-            30: {
-                id: 30,
-                    followerId: 18,
-                        followeeId: 24
+            39: {
+                id: 39,
+                followerId: 18,
+                artist_id: 24
             }
         },
     },
@@ -131,13 +144,17 @@
             modal: "signup" // false if no modal is open
     },
     session: {
-        currentUserId: 11,
-            currentLikes: [11, 18] // we only show the actual likers/liked songs of max one song, reply, or user at a time (and when we have the opportunity to make another request for that information which can populate this array)
+        currentUserId: 3,
+            currentArtitsFollowed: [108, 85]
+            currentArtworkLikes: [77, 96]
     },
     errors: {
-        login: ["Whale-p it seems something went wrong"],
-            songSubmit: ["There's only enough room for a dwarf sperm whale, not a blue whale! Keep it to 280 characters."]
-    }
+        login: { 
+           ["Oh no! it looks like something went wrong"],
+           loginSubmit: ["email or password is invalid"]
+        },
+        sign_up: {
+           ["Oh no! it looks like something went wrong"],
+           signUpSubmit: ["email or password is invalid"]
+    },
 }
-
-```
