@@ -23,7 +23,7 @@
                 medium: "oil on canvas",
                 category: "painting",
                 availability: "for sale",
-                price: $1000000,
+                price: 1000000,
                 condition: "new",
                 signature: "signed on back",
                 certificate_of_authenticity: true,
