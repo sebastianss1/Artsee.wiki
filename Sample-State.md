@@ -15,18 +15,18 @@
         artworks: {
             77: {
                 id: 77,
-                title: "Untitled (Anxious Men)"
-                year: "2020"
-                artist_name: "Rashid Johnson"
-                artist_id: "132"
-                dimensions: "30 x 30in"
-                medium: "oil on canvas"
-                category: "painting"
-                availability: "for sale"
-                price: $1,000,000
-                condition: "new"
-                signature: "signed on back"
-                certificate_of_authenticity: true
+                title: "Untitled (Anxious Men)",
+                year: "2020",
+                artist_name: "Rashid Johnson",
+                artist_id: "132",
+                dimensions: "30 x 30in",
+                medium: "oil on canvas",
+                category: "painting",
+                availability: "for sale",
+                price: $1,000,000,
+                condition: "new",
+                signature: "signed on back",
+                certificate_of_authenticity: true,
                 liked: true // boolean indicating if current user already likes this artwork 
                 createdAt: "2021-04-10T15:13:50.170Z"
             },
