@@ -58,7 +58,6 @@
 | nationality | string | not null, indexed |
 | bio | text | |
 | gallery id | integer | not null, indexed, foreign key |
-| certificate of authenticity | string |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
