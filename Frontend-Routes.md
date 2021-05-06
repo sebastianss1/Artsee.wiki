@@ -3,7 +3,6 @@
 * * App
 * * * NavSidebar
 * * * * NavLinks
-* * * * CurrentUserBlurb
 * * * [ Main Component ]
 * * * RightBar
 
