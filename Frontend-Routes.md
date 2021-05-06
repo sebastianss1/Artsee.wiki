@@ -18,49 +18,49 @@ The following routes will be defined in the App Component, and will render the c
 Note: We cannot have a shared session form for signup/sign in as they are quite different from each other for Twitter.
 
 ## Either:
-* /explore
-* SearchBar
-* SongsIndex
-* SongIndexItem
-* /users/:userId
-* ProfileBanner
-* UserInfo
-* ProfileTabs
-* SongsIndex
-* SongsIndexItem
-* /songs/:songId
-* SongDetails
-* RepliesIndex
-* ReplyIndexItem
-* /replies/:replyId
-* ParentSongDetails
-* ReplyDetails
-* RepliesIndex
-* ReplyIndexItem
-* /search
-* SearchBar
-* ResultsTab
+* `/explore`
+* `SearchBar`
+* `SongsIndex`
+* `SongIndexItem`
+* `/users/:userId`
+* `ProfileBanner`
+* `UserInfo`
+* `ProfileTabs`
+* `SongsIndex`
+* `SongsIndexItem`
+* `/songs/:songId`
+* `SongDetails`
+* `RepliesIndex`
+* `ReplyIndexItem`
+* `/replies/:replyId`
+* `ParentSongDetails`
+* `ReplyDetails`
+* `RepliesIndex`
+* `ReplyIndexItem`
+* `/search`
+* `SearchBar`
+* `ResultsTab`
 * Top (may be "Latest"/"People" instead, which will simply be indexes with index items)
-`* TopSongs`
-`* SongIndexItem`
-`* People`
-`* UserIndexItem`
-`* SongsIndex`
-`* SongIndexItem`
+* `TopSongs`
+* `SongIndexItem`
+* `People`
+* `UserIndexItem`
+* `SongsIndex`
+* `SongIndexItem`
 
 
 ## If logged in:
-`* / (exact)`
-`* Redirects to /home`
-`* /home`
-`* SongForm`
-`* SongsIndex`
-`* SongIndexItem`
+* `/ (exact)`
+* `Redirects to /home`
+* `/home`
+* `SongForm`
+* `SongsIndex`
+* `SongIndexItem`
 
 ## Modals:
-`* signup`
-`* settings`
-`* sing`
-`* reply`
-`* profileDetails`
+* `signup`
+* `settings`
+* `sing`
+* `reply`
+* `profileDetails`
 
