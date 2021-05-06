@@ -10,8 +10,8 @@ The following routes will be defined in the App Component, and will render the c
 
 ## If not logged in:
 * `/`
-*>  `SplashContent`
-*> >   `LoginHeader`
+* >  `SplashContent`
+* >   `LoginHeader`
 * `JoinPrompt`
 * `/login`
 * `LoginForm` 
