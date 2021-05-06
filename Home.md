@@ -4,3 +4,5 @@ Welcome to the Artsee wiki!
 
 * [MVP List](https://github.com/sebastianss1/ARTSEE/wiki/MVP-List)
 * [Schema](https://github.com/sebastianss1/Artsee/wiki/Schema)
+* [Sample State](https://github.com/sebastianss1/Artsee/wiki/Sample-State)
+* 
