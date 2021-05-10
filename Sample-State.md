@@ -157,8 +157,6 @@
             currentArtworkLikes: [77, 96]
         },
     errors: {
-        login: ["Oh no! it looks like something went wrong"], ["email or password is invalid"],
-        sign_up: {
-           ["Oh no! it looks like something went wrong"], ["email or password is invalid"]
+        session: ["Oh no! it looks like something went wrong"]
     },
 }
