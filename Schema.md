@@ -56,8 +56,8 @@
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
 | name | string | not null, indexed |
-| birth year | integer | not null, indexed |
-| death year | integer | |
+| birth year | string | not null, indexed |
+| death year | string | |
 | bio | text | |
 | gallery id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
