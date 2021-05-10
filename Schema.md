@@ -99,14 +99,13 @@
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
 | follower id | integer | not null, indexed, foreign key |
-| artist id | integer | not null, indexed, foreign key|
-| followable id | integer | not null, indexed, foreign key|
+| followable id | reference | not null, indexed, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* index on `[follower id, artist id], unique: true`
+* index on `followable`
 * `follower id` references `users`
-* `artist id` references `artists`
+* Galleries and Artists can be followed
 
 
 ## *`likes`*
