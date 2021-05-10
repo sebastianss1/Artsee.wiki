@@ -16,12 +16,11 @@
             77: {
                 id: 77,
                 title: "Untitled (Anxious Men)",
+                description: "oil on canvas",
                 year: "2020",
-                artist_name: "Rashid Johnson",
                 artist_id: "132",
                 dimensions: "30 x 30in",
-                medium: "oil on canvas",
-                category: "painting",
+                medium_id: 3 (painting)
                 availability: "for sale",
                 price: 1000000,
                 condition: "new",
@@ -33,12 +32,11 @@
             96: {
                 id: 96,
                 title: “Portrait of Casey as a Young Man”,
+                description: "felt, foam,  Digital print on brushed suede",
                 year: "2020",
-                artist_name: "Lucia Hierro",
                 artist_id: "85",
                 dimensions: "22 x 22in",
-                medium: "felt, foam,  Digital print on brushed suede",
-                category: "mixed media",
+                medium_id: 2, ("mixed media")
                 availability: "not for sale", // price does not show if not for sale
                 certificate_of_authenticity: true,
                 liked: true,
@@ -47,12 +45,12 @@
             108: {
                 id: 108,
                 title: “Observation”,
+                description: "archival pigment print",
                 year: "2017",
-                artist_name: "Sadie Barnette",
                 artist_id: "325",
-                dimensions: "24 x 18in",
-                medium: "archival pigment print",
-                category: "print",
+                height_dimensions: 24 inches
+                width_dimensions: 18in,
+                medium_id: 1, (print)
                 about: "This work engages as primary source material the 500-page FBI surveillance file kept on her father, Rodney Barnette, who founded the Compton, California, chapter of the Black Panther Party in 1968. In the artist’s hands these repressive documents are reclaimed – splashed with pink spray paint and adorned with crystals – in an intergenerational assertion of the power of the personal as political. ",
                 availability: "not for sale", // price does not show if not for sale,
                 certificate_of_authenticity: true,
@@ -67,17 +65,14 @@
                 year: "1977",
                 nationality: "American"
                 bio: "Rashid Johnson (born 1977) is an American artist who produces conceptual post-black art."
-                gallery_name: "Hauser & Wirth" // linked through gallery id
-                followed: true // checks if current user follows them
+                gallery_id: 54
                 createdAt: "2021-04-10T15:13:50.170Z"
             85: {
                 id: 85,
                 name: "Lucia Hierro",
                 year: "1987",
-                nationality: "Dominican",
                 bio: "Lucia Hierro (b. 1987) is a Dominican American conceptual artist born and raised in New York City, Washington Heights/Inwood, and currently based in the South Bronx.",
-                gallery_name: "Charlie James Gallery" // linked through gallery id
-                followed: true // checks if current user follows them
+                gallery_id: 160
                 createdAt: "2021-04-10T15:13:50.170Z"
             },
             325: {
@@ -86,8 +81,7 @@
                 year: "1987",
                 nationality: "American",
                 bio: "Sadie Barnette’s multimedia practice illuminates her own family history as it mirrors a collective history of repression and resistance in the United States.",
-                gallery_name: "Jessica Silverman Gallery" // linked through gallery id
-                followed: true // checks if current user follows them
+                gallery_id: 89
                 createdAt: "2021-04-10T15:13:50.170Z"
                  },
            },
@@ -115,6 +109,20 @@
                 about: Jessica Silverman is a contemporary art gallery with an international reputation for curating compelling exhibitions, building artists’ careers, and collaborating with collectors who are keen on positive provenance.",
                 createdAt: "2021-04-10T15:13:50.170Z"
                 },
+            },
+         mediums: {
+            1: {
+                id: 1,
+                name: print,
+            },
+            2: {
+                id: 2,
+                followerId: 3,
+                name: mixed media,
+            },
+            3: {
+                id: 3,
+                name: painting,
             },
         follows: {
             21: {
@@ -149,12 +157,8 @@
             currentArtworkLikes: [77, 96]
         },
     errors: {
-        login: { 
-           ["Oh no! it looks like something went wrong"],
-           loginSubmit: ["email or password is invalid"]
-        },
+        login: ["Oh no! it looks like something went wrong"], ["email or password is invalid"],
         sign_up: {
-           ["Oh no! it looks like something went wrong"],
-           signUpSubmit: ["email or password is invalid"]
+           ["Oh no! it looks like something went wrong"], ["email or password is invalid"]
     },
 }
