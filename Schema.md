@@ -44,7 +44,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* index on `title, artist_id, description, height_dimensions, width_dimensions, medium_id, availability, price, category `
+* index on `title, artist_id, description, height_dimensions, width_dimensions, medium_id, availability, price`
 * index on `[ title, artist id ], unique: true`
 * `artist_id` references `artists`
 
