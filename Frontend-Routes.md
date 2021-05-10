@@ -1,49 +1,49 @@
 ## Organization for Frontend Components:
 * Root
-* * App
-* * * NavSidebar
-* * * * NavLinks
-* * * [ Main Component ]
-* * * RightBar
+> * App
+> > * NavSidebar
+> > >  * NavLinks
+> > * [ Main Component ]
+> > * RightBar
 
 The following routes will be defined in the App Component, and will render the components as the [Main Component] above. The NavSideBar and RightBar components are not rendered for the / or /login routes.
 
 ## If not logged in:
 * `/`
-* *  `ExplorePage`
-* * *    `LoginHeader`
-* * * `JoinPrompt`
+> *  `ExplorePage`
+> > *    `LoginHeader`
+> > * `JoinPrompt`
 * `/login`
-* * `LoginForm` 
+> * `LoginForm` 
 
 ## Either:
 * `/explore`
-* * `SearchBar`
-* * `ArtworksIndex`
-* * * `ArtworkIndexItem`
+> * `SearchBar`
+> * `ArtworksIndex`
+> > * `ArtworkIndexItem`
 
 * `/users/:userId`
-* * `ProfileBanner`
-* * `UserInfo`
-* * `ArtworkIndex`
-* * * `ArtworkIndexItem`
+> * `ProfileBanner`
+> * `UserInfo`
+> * `ArtworkIndex`
+> > * `ArtworkIndexItem`
 
 * `/artwork/:artwork_id`
-* * `ArtworkDetails`
+> * `ArtworkDetails`
 
 * `/artist/:artwork_id`
-* * `ArtistDetails`
+> * `ArtistDetails`
 
 * `/search`
-* * `SearchBar`
-* * `ResultsTab`
+> * `SearchBar`
+> * `ResultsTab`
 
 ## If logged in:
 * `/ (exact)`
-* * `Redirects to /home`
+> * `Redirects to /home`
 * `/home`
-* * `ArtworkIndex`
-* * `ArtworkIndexItem`
+> * `ArtworkIndex`
+> * `ArtworkIndexItem`
 
 ## Modals:
 * `signup`
