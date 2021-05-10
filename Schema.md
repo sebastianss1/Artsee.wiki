@@ -56,14 +56,14 @@
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
 | name | string | not null, indexed |
-| birth year | string | not null, indexed |
-| death year | string | |
+| birth_year | string | not null, indexed |
+| death_year | string | |
 | bio | text | |
 | gallery id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* index on `name, birth year, nationality, gallery id`
+* index on `name, birth_year, death_year, gallery id`
 * `gallery id` references `galleries`
 * Artists can be associated with many Galleries
 
