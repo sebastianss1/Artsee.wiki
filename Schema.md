@@ -34,7 +34,7 @@
 | description | string | not null, indexed |
 | height_dimensions | float | not null, indexed |
 | width_dimensions | float | not null, indexed |
-| medium_id | string | not null, indexed |
+| medium_id | integer | not null, indexed |
 | availability | boolean | not null, indexed |
 | price | integer | not null, indexed |
 | about | text |  |
