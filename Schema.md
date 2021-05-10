@@ -17,6 +17,7 @@
 
 * index on `email, unique: true`
 * index on `name`
+* index on `reason_for_using`
 * index on `session_token, unique: true`
 * reasons for using incl: "buy art & design", "sell art & design", "research art prices", "learn about art"
 
