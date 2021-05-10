@@ -29,7 +29,7 @@
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
 | title | string | not null, indexed |
-| year | integer | not null, indexed |
+| year | string | not null, indexed |
 | artist_id | integer | not null, indexed, foreign key |
 | description | string | not null, indexed |
 | height_dimensions | float | not null, indexed |
